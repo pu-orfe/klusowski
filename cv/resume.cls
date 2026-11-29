@@ -114,7 +114,7 @@
   \par\addvspace{3pt}\noindent
   \begin{minipage}{\linewidth}
     \setlength{\parskip}{0pt}%
-    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.22in}@{\hspace{1em}}>{\raggedright\arraybackslash}X@{}}
+    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.45in}@{\hspace{1em}}>{\raggedright\arraybackslash}X@{}}
       {\small #1} & #2\IfBlankF{#3}{\newline {\small #3}}
     \end{tabularx}
   \end{minipage}\par
@@ -161,5 +161,5 @@
       }%
     \end{minipage}\par\nopagebreak
   }%
-  \IfBlankF{#5}{\begin{itemize}[label=\textperiodcentered]#5\end{itemize}}%
+  \IfBlankF{#5}{\begin{itemize}[label=\textperiodcentered]\raggedright #5\end{itemize}}%
 }{\par}
